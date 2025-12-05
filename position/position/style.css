@@ -1,0 +1,30 @@
+* {
+    box-sizing: border-box;
+} 
+
+.container {
+    width: 620px;
+    height: 620px;
+    border: 10px solid red;
+    margin: 200px;
+}
+
+.container div {
+    color: #fff;
+    text-align: center;
+    font-size: 30px;
+    width: 200px;
+    height: 200px;
+}
+
+.box_1 {
+    background: #e67e22;
+}
+
+.box_2 {
+    background: #27ae60;
+}
+
+.box_3 {
+    background: #3498db;
+}

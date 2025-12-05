@@ -1,0 +1,36 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #eccc68;
+}
+
+h1 {
+    font-size: 50px;
+    text-align: center;
+    color: #fc5c65;
+}
+
+input {
+    max-width: 800px;
+    min-width: 500px;
+    width: 70%;
+    height: 50px;
+    border: 3px solid #ff6b81;
+    border-radius: 30px;
+    outline: none;
+    padding: 0px 30px;
+    font-size: 24px;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+input:hover {
+    transform: translateY(-10px);
+}
+
+.search-bar {
+    display: flex;
+    justify-content: center;
+}

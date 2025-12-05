@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+} 
+
+.container {
+    width: 400px;
+    height: 400px;
+    background: #f1c40f;
+    padding: 50px;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+}
+
+.box_1 {
+    background: #e67e22;
+}
+
+.box_2 {
+    background: #27ae60;
+}
+
+.box_3 {
+    background: #3498db;
+}
